@@ -4,7 +4,7 @@
   <p>Membantu UMKM, kafe, toko retail, dan individu membangun website modern yang cepat, responsif di HP, dan siap pakai.</p>
 
   <p>
-    <a href="https://wa.me/628XXXXXXXXXX">
+    <a href="https://wa.me/6281578019664?text=Halo%20Rofi%2C%20saya%20tertarik%20konsultasi%20pembuatan%20website.">
       <img src="https://img.shields.io/badge/WhatsApp-Konsultasi_Gratis-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
     </a>
     <a href="https://rofiihsan99.github.io/kopi-nusa/">
