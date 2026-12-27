@@ -10,8 +10,8 @@
       <img src="https://img.shields.io/badge/Gmail-Kirim_Email-24292F?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" />
     </a>
     &nbsp;
-    <a href="https://rofiihsan99.github.io/kopi-nusa/">
-      <img src="https://img.shields.io/badge/Live_Demo-Kopi_Nusa-24292F?style=flat-square&logo=googlechrome&logoColor=white" alt="Demo" />
+    <a href="https://rofiihsan99.github.io/website-umkm/">
+      <img src="https://img.shields.io/badge/Live_Demo-Website_UMKM-24292F?style=flat-square&logo=googlechrome&logoColor=white" alt="Demo" />
     </a>
   </p>
 </div>
@@ -35,8 +35,8 @@
       <img src="https://img.shields.io/badge/Gmail-Kirim_Email-24292F?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" />
     </a>
     &nbsp;
-    <a href="https://rofiihsan99.github.io/kopi-nusa/">
-      <img src="https://img.shields.io/badge/Live_Demo-Kopi_Nusa-24292F?style=flat-square&logo=googlechrome&logoColor=white" alt="Demo" />
+    <a href="https://rofiihsan99.github.io/website-umkm/">
+      <img src="https://img.shields.io/badge/Live_Demo-Website_UMKM-24292F?style=flat-square&logo=googlechrome&logoColor=white" alt="Demo" />
     </a>
   </p>
 
@@ -45,7 +45,7 @@
 ### 🚀 Portofolio Proyek Pilihan
 | Proyek | Deskripsi Singkat | Teknologi |
 | :--- | :--- | :--- |
-| **[Kopi Nusa](https://rofiihsan99.github.io/kopi-nusa/)** | Website katalog kafe modern dengan mode terang/gelap, filter menu, dan desain responsif. | HTML, CSS, JavaScript |
+| **[Kopi Nusa](https://rofiihsan99.github.io/website-umkm/)** | Website katalog kafe modern dengan mode terang/gelap, filter menu, dan desain responsif. | HTML, CSS, JavaScript |
 | **[Website UMKM](https://github.com/rofiihsan99/website-umkm)** | Platform profil dan etalase digital untuk mendukung pelaku usaha lokal. | HTML, CSS, Bootstrap, JS |
 | **[Toko Batik Mas Rofi](https://github.com/rofiihsan99/toko-batik-mas-rofi)** | Sistem informasi dan katalog penjualan online khusus toko batik. | Python, Flask, HTML/CSS |
 | **[Cafe Sore](https://github.com/rofiihsan99/Cafe-sore)** | Website multi-halaman untuk pemesanan dan informasi menu kafe. | HTML, CSS, JS |
