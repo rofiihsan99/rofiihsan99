@@ -8,7 +8,7 @@
       <img src="https://img.shields.io/badge/WhatsApp-Konsultasi_Gratis-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" />
     </a>
     &nbsp;
-    <a href="mailto:emailkamu@gmail.com?subject=Konsultasi%20Pembuatan%20Website">
+    <a href="mailto:rofterdepan@gmail.com?subject=Konsultasi%20Pembuatan%20Website">
       <img src="https://img.shields.io/badge/Gmail-Kirim_Email-24292F?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" />
     </a>
     &nbsp;
