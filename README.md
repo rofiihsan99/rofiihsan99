@@ -47,7 +47,7 @@
 | Proyek *(Klik untuk Akses)* | Deskripsi Singkat | Teknologi |
 | :--- | :--- | :--- |
 | **[Website UMKM & Katalog Kopi Nusa](https://rofiihsan99.github.io/website-umkm/)** | Platform profil usaha dan etalase digital terpadu untuk UMKM lokal & kafe dengan desain responsif, filter produk, dan navigasi modern. | HTML5, CSS3, Bootstrap, JavaScript |
-| **[Cafe Sore](https://rofiihsan99.github.io/Cafe-sore/)** | Website multi-halaman untuk informasi profil, galeri, dan katalog menu kafe interaktif. | HTML5, CSS3, JavaScript |
+| **[Cafe Sore](https://github.com/rofiihsan99/Cafe-sore)** | Website multi-halaman untuk informasi profil, galeri, dan katalog menu kafe interaktif. | HTML5, CSS3, JavaScript |
 | **[Toko Batik Mas Rofi](https://github.com/rofiihsan99/toko-batik-mas-rofi)** | Sistem informasi manajemen dan katalog penjualan online khusus toko batik *(Source Code)*. | Python, Flask, HTML/CSS |
 
 ---
