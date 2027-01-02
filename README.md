@@ -4,7 +4,7 @@
   <p>Membantu UMKM, kafe, toko retail, dan personal brand membangun website modern yang cepat, responsif di perangkat mobile, serta siap digunakan untuk menunjang bisnis.</p>
 
   <p>
-    <a href="https://wa.me/6281578019664?text=Halo%20Rofi%2C%20saya%20tertarik%20konsultasi%20pembuatan%20website.">
+    <a href="https://api.whatsapp.com/send?phone=6281578019664&text=Halo%20Rofi%2C%20saya%20tertarik%20konsultasi%20pembuatan%20website.">
       <img src="https://img.shields.io/badge/WhatsApp-Konsultasi_Gratis-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" />
     </a>
     &nbsp;
@@ -38,6 +38,7 @@
   <a href="https://flask.palletsprojects.com/" target="_blank"><img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" /></a>
   <a href="https://www.mysql.com/" target="_blank"><img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /></a>
   <a href="https://linuxmint.com/" target="_blank"><img src="https://img.shields.io/badge/Linux_Mint-87CF3E?style=flat-square&logo=linuxmint&logoColor=white" alt="Linux Mint" /></a>
+  <a href="https://fedoraproject.org/" target="_blank"><img src="https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&logo=fedora&logoColor=white" alt="Fedora" /></a>
   <a href="https://git-scm.com/" target="_blank"><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /></a>
 </p>
 
